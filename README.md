@@ -120,9 +120,14 @@ I used the following websites and documentation during the project:
 
 ## Project Links
 
-- **GitHub Repository:** To be added.
-- **Published Application:** To be added.
-- **Demo Video:** To be added.
+- **GitHub Repository:**
+https://github.com/chaudharysatyandrakumar-boop/WeatherWear_clothing_advisor.git 
+
+- **Published Application:** 
+https://weatherwear-clothing-advisor.netlify.app 
+
+- **Demo Video:** 
+https://drive.google.com/file/d/1IRnGNWZz4O5Hima-c7Ec-9hU85pIMk4v/view?usp=sharing
 
 ## Author
 
