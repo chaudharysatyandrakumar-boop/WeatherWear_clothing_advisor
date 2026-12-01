@@ -1,0 +1,296 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F0E8;
+    color: #33312F;
+    font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+    background-color: #F5F0E8;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #33312F;
+}
+
+.nav-link {
+    color: #55504A;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #A17D5C;
+}
+
+.hero-section {
+    padding: 90px 0;
+    background-color: #E8DED1;
+}
+
+.hero-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #92765C;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #71685F;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    padding: 12px 25px;
+}
+
+.section {
+    padding: 65px 0 20px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:not(.eyebrow) {
+    color: #71685F;
+}
+
+.search-container {
+    display: flex;
+    gap: 12px;
+    max-width: 550px;
+}
+
+.search-container input {
+    padding: 13px;
+    border: 1px solid #D8C8B5;
+    background: #FFFFFF;
+}
+
+.search-container button {
+    padding: 12px 25px;
+}
+
+.weather-card,
+.content-card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(50, 40, 30, 0.05);
+}
+
+.weather-placeholder {
+    color: #8C8175;
+}
+
+.weather-location {
+    color: #8C8175;
+    font-size: 14px;
+}
+
+.weather-temperature {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.weather-symbol {
+    font-size: 45px;
+}
+
+.weather-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.weather-detail {
+    background: #F5F0E8;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.forecast-card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 20px 12px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(50, 40, 30, 0.04);
+}
+
+.forecast-card h6 {
+    font-weight: 700;
+}
+
+.forecast-icon {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.forecast-temperature {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.forecast-rain {
+    color: #8C8175;
+    font-size: 12px;
+}
+
+.recommendation-list {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.recommendation-list li {
+    padding: 5px 0;
+}
+
+.recommendation-explanation {
+    color: #71685F;
+}
+
+.wardrobe-card,
+.favourite-card {
+    background: #F9F6F1;
+    border: 1px solid #E8DED1;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.wardrobe-card h5,
+.favourite-card h5 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 8px;
+}
+
+.wardrobe-card p,
+.favourite-card p {
+    color: #8C8175;
+    font-size: 14px;
+}
+
+footer {
+    margin-top: 80px;
+    padding: 40px 0;
+    background-color: #33312F;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+footer .small {
+    color: #C9BFB4;
+    margin-top: 15px;
+}
+
+footer a {
+    color: #E8DED1;
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-container button {
+        width: 100%;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .weather-temperature {
+        font-size: 48px;
+    }
+
+    .weather-card,
+    .content-card {
+        padding: 20px;
+    }
+}
+
+/* Wardrobe image styling */
+.wardrobe-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 190px;
+    background: #E8DED1;
+    color: #71685F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.wardrobe-card {
+    background: #F9F6F1;
+    border: 1px solid #E8DED1;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.wardrobe-card h5 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.wardrobe-card p {
+    color: #71685F;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
